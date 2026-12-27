@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill 管理",
+    "description": "查看 DSH 中全部生效的 skill、来源、调用权限以及它们所在的工作区和预设；提供 skill_catalog 与 skill_author 工具，用于查询作用域和引导式创建 SKILL.md。"
+  }
+}

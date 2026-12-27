@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill Studio",
+    "description": "Inspect all effective DSH skills, their sources, invocation permissions, workspaces and presets; provides skill_catalog and skill_author tools for exploring scopes and guided SKILL.md authoring."
+  }
+}

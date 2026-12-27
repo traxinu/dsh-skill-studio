@@ -1,0 +1,7 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Skill studio">
+  <rect x="7" y="6" width="34" height="36" rx="8" stroke="#658EFF" stroke-width="2.4"/>
+  <circle cx="17" cy="18" r="3.2" stroke="#2FB98D" stroke-width="2.2"/>
+  <circle cx="32" cy="18" r="3.2" stroke="#2FB98D" stroke-width="2.2"/>
+  <circle cx="24" cy="31" r="3.2" stroke="#2FB98D" stroke-width="2.2"/>
+  <path d="M19.8 20.2L22.5 27.7M29.2 20.2L25.5 27.7M20.2 18H28.8" stroke="#658EFF" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

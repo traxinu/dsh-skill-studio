@@ -1,0 +1,60 @@
+{
+  "name": "@traxinu/dsh-skill-studio",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "DSH skill studio: list all effective skills and their scopes, and guide authoring of new skills through tools and a read-only management page.",
+  "license": "MIT",
+  "author": "traxinu",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "skills",
+    "skill-authoring",
+    "management-ui"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/traxinu/dsh-skill-studio.git"
+  },
+  "homepage": "https://github.com/traxinu/dsh-skill-studio#readme",
+  "bugs": {
+    "url": "https://github.com/traxinu/dsh-skill-studio/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/skill-studio.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

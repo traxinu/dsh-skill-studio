@@ -1,0 +1,3 @@
+- insert:
+    - id: "@traxinu/dsh-skill-studio:studio"
+      name: "@traxinu/dsh-skill-studio"
